@@ -5,3 +5,4 @@
 .policy-table th{border-bottom-color:#84958a}
 .todo{background:#fff4d6;border:1px dashed #c99a2e;padding:0 .3rem;border-radius:.25rem}
 .related{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #dce4dd}
+.policy-table th[scope="row"]{width:7.5em;word-break:keep-all}
